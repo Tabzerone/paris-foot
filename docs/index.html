@@ -7,7 +7,7 @@
 .m{color:var(--mut);font-size:13px}.v{border-left:4px solid var(--ac)}.w2{border-left:4px solid var(--bad)}
 .t{font-size:13px;margin-top:4px}pre{white-space:pre-wrap;font-size:11px;overflow-x:auto}
 summary{font-weight:600;padding:8px 0}
-</style></head><body><div class='w'><h1>⚽ Paris Foot</h1><div class='m'>Mis à jour le 09/12/2026 à 20:17 UTC</div><h2>Écarts avec le marché (0)</h2><div class='m'>Un bookmaker affiche une cote plus haute que la cote juste du marché. Vérifie chez TON bookmaker : ne parie que si sa cote ≥ cote juste × 1,03.</div><div class='c'>Aucun écart pour l'instant. Ne pas parier est une décision valable.</div><h2>Tous les matchs (0)</h2><div class='c'>Aucun match trouvé (trêve internationale ?).</div><p class='m'>Aucune méthode ne garantit de gagner. Ne joue que ce que tu peux perdre.</p><details><summary>Diagnostic</summary><pre>historique jusqu&#x27;au 07/12/2026 (11390 matchs)
+</style></head><body><div class='w'><h1>⚽ Paris Foot</h1><div class='m'>Mis à jour le 10/12/2026 à 22:13 UTC</div><h2>Écarts avec le marché (0)</h2><div class='m'>Un bookmaker affiche une cote plus haute que la cote juste du marché. Vérifie chez TON bookmaker : ne parie que si sa cote ≥ cote juste × 1,03.</div><div class='c'>Aucun écart pour l'instant. Ne pas parier est une décision valable.</div><h2>Tous les matchs (0)</h2><div class='c'>Aucun match trouvé (trêve internationale ?).</div><p class='m'>Aucune méthode ne garantit de gagner. Ne joue que ce que tu peux perdre.</p><details><summary>Diagnostic</summary><pre>historique jusqu&#x27;au 07/12/2026 (11391 matchs)
 fixtures.csv : 38 lignes, 94 colonnes
 championnats présents : E1:12, EC:12, I2:10, SP2:3, E2:1
 dates : 08/12/2026 -&gt; 10/12/2026
@@ -35,12 +35,12 @@ Série &gt;= 4 : n=  134 ROI   +6.9%  [-10% ; +24%]
 B) ÉCART AVEC LE MARCHÉ : cote max d&#x27;un bookmaker vs cote juste du marché
    (cote juste = cotes moyennes de clôture sans marge ; diagnostic, pas pari réel)
 
-Tout parier à la cote MAX      : n=47815 ROI   -2.1%  [-3% ; -1%]
-Tout parier à la cote MOYENNE  : n=47815 ROI   -6.2%  [-7% ; -5%]
+Tout parier à la cote MAX      : n=47820 ROI   -2.1%  [-3% ; -1%]
+Tout parier à la cote MOYENNE  : n=47820 ROI   -6.2%  [-7% ; -5%]
 
 Écart &gt;= 2% :
-   à la cote max     : n=14380 ROI   +4.9%  [+2% ; +8%]
-   à la cote moyenne : n=14380 ROI   -0.6%  [-3% ; +2%]   &lt;- ce que tu obtiendrais chez un bookmaker ordinaire
+   à la cote max     : n=14381 ROI   +4.9%  [+2% ; +8%]
+   à la cote moyenne : n=14381 ROI   -0.6%  [-3% ; +2%]   &lt;- ce que tu obtiendrais chez un bookmaker ordinaire
 
 Écart &gt;= 5% :
    à la cote max     : n= 7774 ROI   +5.8%  [+2% ; +10%]
@@ -54,7 +54,7 @@ Tout parier à la cote MOYENNE  : n=47815 ROI   -6.2%  [-7% ; -5%]
 
 Lecture : seul un ROI positif ET dont l&#x27;intervalle exclut 0 compte.
 </pre></details><details><summary>Backtest du modèle de Poisson</summary><pre>Chargement des données…
-9564 matchs analysés (06/08/2021 → 07/12/2026)
+9565 matchs analysés (06/08/2021 → 07/12/2026)
 
 ============================================================
 1) STRATÉGIE SÉRIES : une équipe n&#x27;a pas marqué depuis N matchs
@@ -62,7 +62,7 @@ Lecture : seul un ROI positif ET dont l&#x27;intervalle exclut 0 compte.
 Base : une équipe marque dans 74.2% des matchs
 
  N | éq. concernées | marque ensuite | matchs | BTTS | Over2.5 | ROI Over2.5 | ROI Under2.5
- 2 |           1405 |          67.8% |   1343 |  53% |    54%  |       +2.0% |      -12.3%
+ 2 |           1404 |          67.8% |   1342 |  53% |    54%  |       +1.9% |      -12.2%
  3 |            452 |          69.0% |    446 |  57% |    57%  |       +9.7% |      -18.9%
  4 |            135 |          74.1% |    134 |  59% |    54%  |       +6.9% |      -14.2%
  5 |             34 |          67.6% |     33 |  48% |    45%  |      -12.9% |       +7.5%
@@ -74,26 +74,26 @@ Base : une équipe marque dans 74.2% des matchs
 ============================================================
 2) MODÈLE DE POISSON : paris à valeur (cotes moyennes réelles)
 ============================================================
-Référence (parier sur tout, cote ≤ 4.0) : ROI -4.8% sur 38813 paris  ← c&#x27;est la marge du bookmaker
+Référence (parier sur tout, cote ≤ 4.0) : ROI -4.8% sur 38818 paris  ← c&#x27;est la marge du bookmaker
 
  Avantage min | paris | % gagnés | ROI mise fixe
-      0%      | 13941 |   44.0%  | -6.6%
-      3%      | 12041 |   43.7%  | -6.8%
-      5%      | 10870 |   43.3%  | -6.9%
-     10%      |  8260 |   42.3%  | -7.2%
-     15%      |  6158 |   40.4%  | -8.6%
+      0%      | 13946 |   44.1%  | -6.6%
+      3%      | 12047 |   43.7%  | -6.8%
+      5%      | 10876 |   43.3%  | -6.9%
+     10%      |  8263 |   42.3%  | -7.2%
+     15%      |  6163 |   40.4%  | -8.5%
 
 Détail par pari à avantage ≥ 5% :
-   1          2178 paris   ROI -11.2%
-   2          2220 paris   ROI -6.3%
+   1          2182 paris   ROI -11.2%
+   2          2222 paris   ROI -6.3%
    N           582 paris   ROI -5.9%
-   Over2.5    2658 paris   ROI -4.8%
-   Under2.5   3232 paris   ROI -6.3%
+   Over2.5    2660 paris   ROI -4.8%
+   Under2.5   3230 paris   ROI -6.3%
 
 ============================================================
 3) SIMULATION : 10 € de départ, mise 5% du capital
 ============================================================
-10870 paris → capital final 0.00 €   (pire baisse depuis un sommet : 100%)
+10876 paris → capital final 0.00 €   (pire baisse depuis un sommet : 100%)
 
 ATTENTION : même un ROI positif ici n&#x27;est pas une garantie. Les bookmakers
 limitent les comptes gagnants et les cotes réelles bougent. Valide d&#x27;abord
